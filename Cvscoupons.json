@@ -1,0 +1,16 @@
+[
+  {
+    "title": "15% Off CVS Beauty",
+    "description": "Save on select CVS beauty products.",
+    "code": "BEAUTY15",
+    "expiry": "Expires 02/28/2026",
+    "url": "https://www.cvs.com/"
+  },
+  {
+    "title": "$5 Off $25+",
+    "description": "Take $5 off when you spend $25 or more.",
+    "code": "SAVE5",
+    "expiry": "Expires 03/10/2026",
+    "url": "https://www.cvs.com/"
+  }
+]
